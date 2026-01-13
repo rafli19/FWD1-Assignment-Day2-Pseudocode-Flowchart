@@ -1,0 +1,166 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0" version="28.2.5">
+  <diagram id="C5RBs43oDa-KdzZeNtuy" name="Page-1">
+    <mxGraphModel dx="1880" dy="1067" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="WIyWlLk6GJQsqaUBKTNV-1" parent="WIyWlLk6GJQsqaUBKTNV-0" />
+        <mxCell id="J-trCKx931klsauPhscO-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-0" target="J-trCKx931klsauPhscO-1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-0" value="Start" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="277" y="10" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-1" target="J-trCKx931klsauPhscO-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-1" value="Input Nilai" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="257" y="110" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-3" target="J-trCKx931klsauPhscO-30">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="456.54999999999995" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-12" value="True" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="J-trCKx931klsauPhscO-11">
+          <mxGeometry x="-0.1469" y="6" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-17" value="False" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-3" target="J-trCKx931klsauPhscO-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-3" value="Else If&amp;nbsp;&lt;div&gt;nilai &amp;gt;=76&amp;nbsp;&lt;div&gt;&amp;amp;&amp;amp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&amp;lt;=100&lt;/div&gt;&lt;/div&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="257" y="350" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-4" target="J-trCKx931klsauPhscO-31">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="456.54999999999995" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-14" value="True" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="J-trCKx931klsauPhscO-13">
+          <mxGeometry x="-0.0462" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-18" value="False" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-4" target="J-trCKx931klsauPhscO-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-4" value="Else If&amp;nbsp;&lt;div&gt;nilai &amp;gt;=51&amp;nbsp;&lt;div&gt;&amp;amp;&amp;amp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&amp;lt;=75&lt;/div&gt;&lt;/div&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="257" y="490" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-15" value="True" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="456.54999999999995" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-5" value="Else If&amp;nbsp;&lt;div&gt;nilai &amp;gt;=26&amp;nbsp;&lt;div&gt;&amp;amp;&amp;amp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&amp;lt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;=50&lt;/span&gt;&lt;/div&gt;&lt;/div&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="257" y="630" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-16" value="True" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-6">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="456.54999999999995" y="820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-35" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-6" target="J-trCKx931klsauPhscO-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-37" value="False" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="J-trCKx931klsauPhscO-35">
+          <mxGeometry x="-0.475" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-6" value="Else If&amp;nbsp;&lt;div&gt;nilai &amp;gt;=0&amp;nbsp;&lt;div&gt;&amp;amp;&amp;amp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;&amp;lt;=25&lt;/div&gt;&lt;/div&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="257" y="770" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-30" target="J-trCKx931klsauPhscO-34">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="387" y="953.4286063058034" as="targetPoint" />
+            <mxPoint x="587.4500000000003" y="400" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="697" y="400" />
+              <mxPoint x="697" y="940" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-26" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;strokeColor=default;endArrow=classic;endFill=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="697" y="539.5714285714287" as="targetPoint" />
+            <mxPoint x="587.4500000000003" y="540" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="637" y="540" />
+              <mxPoint x="637" y="540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=classic;endFill=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="697" y="679.5714285714287" as="targetPoint" />
+            <mxPoint x="587.4500000000003" y="680" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="627" y="680" />
+              <mxPoint x="627" y="680" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endArrow=classic;endFill=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="697" y="819.5714285714287" as="targetPoint" />
+            <mxPoint x="587.4500000000003" y="820" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-19" value="False" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-5" target="J-trCKx931klsauPhscO-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-23" value="End" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.start_1;whiteSpace=wrap;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="277" y="1010" width="100" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-30" value="Grade A&lt;div&gt;&quot;Excellent&quot;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="456" y="370" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-31" value="Grade B&lt;div&gt;&quot;Good Job&quot;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="456" y="510" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-32" value="Grade C&lt;div&gt;&quot;Keep Practicing&quot;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="456" y="650" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-33" value="Grade D&lt;div&gt;&quot;Needs Improvement&quot;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="456" y="790" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-34" target="J-trCKx931klsauPhscO-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-34" value="Print Grade dan Feedback" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="257" y="910" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-38" target="J-trCKx931klsauPhscO-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-41" value="False" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="J-trCKx931klsauPhscO-40">
+          <mxGeometry x="-0.175" y="-3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-38" target="J-trCKx931klsauPhscO-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-46" value="True" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="J-trCKx931klsauPhscO-45">
+          <mxGeometry x="-0.0694" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-47" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-38" target="J-trCKx931klsauPhscO-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-38" value="If nilai &amp;lt;0&amp;nbsp;&lt;div&gt;||&amp;nbsp;&lt;/div&gt;&lt;div&gt;&amp;gt;100&lt;/div&gt;" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.decision;whiteSpace=wrap;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="257" y="210" width="140" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-44" value="Print&lt;br&gt;&quot;Nilai tidak valid&quot;" style="shape=parallelogram;html=1;strokeWidth=2;perimeter=parallelogramPerimeter;whiteSpace=wrap;rounded=1;arcSize=12;size=0.23;" vertex="1" parent="WIyWlLk6GJQsqaUBKTNV-1">
+          <mxGeometry x="80" y="230" width="140" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="J-trCKx931klsauPhscO-48" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="WIyWlLk6GJQsqaUBKTNV-1" source="J-trCKx931klsauPhscO-44" target="J-trCKx931klsauPhscO-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
